@@ -1,0 +1,9 @@
+# Dataset and generated outputs
+dataset/
+page_crops/
+enhanced/
+gui_output/
+analysis/
+synthetic_benchmark/
+__pycache__/
+*.pyc
